@@ -1,0 +1,14 @@
+{
+  "name": "@majesticfudgie/ifp-reader",
+  "version": "1.0.0",
+  "main": "build/index.js",
+  "license": "MIT",
+  "typings": "build/index.d.ts",
+  "scripts": {
+    "start": "node .",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.11"
+  }
+}
